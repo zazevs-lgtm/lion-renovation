@@ -1,0 +1,5 @@
+# Заменить [домен] на реальный домен сайта (без https://), например: https://example-renovation.com.ua/sitemap.xml
+User-agent: *
+Allow: /
+
+Sitemap: https://[домен]/sitemap.xml
